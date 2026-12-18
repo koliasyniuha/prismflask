@@ -1,0 +1,33 @@
+{
+  "events": [
+    {
+      "id": "lunar",
+      "start": "02-03",
+      "end": "02-17",
+      "goal": 25,
+      "skin": "liquid.ember",
+      "title": {
+        "en": "Lunar New Year",
+        "uk": "Місячний Новий рік",
+        "de": "Mondneujahr",
+        "fr": "Nouvel An lunaire",
+        "es": "Año Nuevo Lunar",
+        "pt-BR": "Ano Novo Lunar",
+        "pt-PT": "Ano Novo Lunar",
+        "it": "Capodanno lunare",
+        "nl": "Maan-Nieuwjaar",
+        "sv": "Månnyår",
+        "pl": "Księżycowy Nowy Rok",
+        "tr": "Ay Yeni Yılı",
+        "ja": "旧正月",
+        "ko": "설날",
+        "zh-Hans": "春节",
+        "zh-Hant": "農曆新年",
+        "id": "Tahun Baru Imlek",
+        "vi": "Tết Nguyên Đán",
+        "th": "ตรุษจีน",
+        "ar": "رأس السنة القمرية"
+      }
+    }
+  ]
+}
